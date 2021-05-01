@@ -1,4 +1,4 @@
-# Modelling 2AFC task behavioral data of decision making
+# Modelling 2AFC task of decision making
 
 D: The number of dots moving in the stimulus
 Nr: Number of dots moving right 
